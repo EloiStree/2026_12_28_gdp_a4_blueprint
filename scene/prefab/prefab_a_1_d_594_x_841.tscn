@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cvdoyeq7utemt"]
+
+[ext_resource type="Texture2D" uid="uid://djw0na7e0flgv" path="res://addons/2026_12_28_gdp_a4_blueprint/svg/a1_594_x_841.svg" id="1_e8hho"]
+[ext_resource type="ArrayMesh" uid="uid://dg4s3y55sj7fe" path="res://addons/2026_12_28_gdp_a4_blueprint/3d/a1_594_x_841.obj" id="1_fkqss"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_60gwj"]
+albedo_texture = ExtResource("1_e8hho")
+
+[node name="A1D594x841" type="Node3D" unique_id=1998963230]
+
+[node name="A15D94X841" type="MeshInstance3D" parent="." unique_id=1375535945]
+material_override = SubResource("StandardMaterial3D_60gwj")
+mesh = ExtResource("1_fkqss")

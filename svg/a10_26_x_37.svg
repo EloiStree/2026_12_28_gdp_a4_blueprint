@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26mm" height="37mm" viewBox="0 0 26 37">
+  <title>A10 blueprint grid, 26 x 37 mm</title>
+  <desc>Portrait sheet with 1 mm fine guides and emphasized 5 mm square guides.</desc>
+  <rect width="26" height="37" fill="#103b5c"/>
+  <g transform="translate(0 37) scale(1 -1)">
+    <path d="M1 0V37 M2 0V37 M3 0V37 M4 0V37 M6 0V37 M7 0V37 M8 0V37 M9 0V37 M11 0V37 M12 0V37 M13 0V37 M14 0V37 M16 0V37 M17 0V37 M18 0V37 M19 0V37 M21 0V37 M22 0V37 M23 0V37 M24 0V37 M25 0V37 M0 1H26 M0 2H26 M0 3H26 M0 4H26 M0 6H26 M0 7H26 M0 8H26 M0 9H26 M0 11H26 M0 12H26 M0 13H26 M0 14H26 M0 16H26 M0 17H26 M0 18H26 M0 19H26 M0 21H26 M0 22H26 M0 23H26 M0 24H26 M0 26H26 M0 27H26 M0 28H26 M0 29H26 M0 31H26 M0 32H26 M0 33H26 M0 34H26 M0 36H26" fill="none" stroke="#68b8d3" stroke-opacity="0.42" stroke-width="0.08"/>
+    <path d="M0 0V37 M5 0V37 M10 0V37 M15 0V37 M20 0V37 M25 0V37 M0 0H26 M0 5H26 M0 10H26 M0 15H26 M0 20H26 M0 25H26 M0 30H26 M0 35H26" fill="none" stroke="#b8efff" stroke-opacity="0.88" stroke-width="0.16"/>
+  </g>
+  <rect x="0.08" y="0.08" width="25.84" height="36.84" fill="none" stroke="#d4f6ff" stroke-width="0.16"/>
+</svg>

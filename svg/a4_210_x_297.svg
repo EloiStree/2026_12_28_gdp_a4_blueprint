@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <title>A4 blueprint grid, 210 x 297 mm</title>
+  <desc>Portrait sheet with 1 mm fine guides, emphasized 5 mm square guides, and 10 cm reference lines from the bottom-left.</desc>
+  <defs>
+    <pattern id="fine-grid" width="1" height="1" patternUnits="userSpaceOnUse">
+      <path d="M0 0V1 M0 0H1" fill="none" stroke="#68b8d3" stroke-opacity="0.42" stroke-width="0.08"/>
+    </pattern>
+    <pattern id="major-grid" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 0V5 M0 0H5" fill="none" stroke="#b8efff" stroke-opacity="0.88" stroke-width="0.16"/>
+    </pattern>
+  </defs>
+  <rect width="210" height="297" fill="#103b5c"/>
+  <g transform="translate(0 297) scale(1 -1)">
+    <rect width="210" height="297" fill="url(#fine-grid)"/>
+    <rect width="210" height="297" fill="url(#major-grid)"/>
+  </g>
+  <path d="M100 0V297 M200 0V297 M0 97H210 M0 197H210" fill="none" stroke="#ffd166" stroke-opacity="0.9" stroke-width="0.4"/>
+  <rect x="0.08" y="0.08" width="209.84" height="296.84" fill="none" stroke="#d4f6ff" stroke-width="0.16"/>
+</svg>

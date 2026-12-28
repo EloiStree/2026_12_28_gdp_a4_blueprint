@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://du4iwlkt877uy"]
+
+[ext_resource type="PackedScene" uid="uid://bhcwto6jfbhib" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_0_d_841_x_1189.tscn" id="1_p6df0"]
+[ext_resource type="PackedScene" uid="uid://cvdoyeq7utemt" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_1_d_594_x_841.tscn" id="2_wikeo"]
+[ext_resource type="PackedScene" uid="uid://ciyk6omt6ri4p" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_2_d_420_x_594.tscn" id="3_m1doi"]
+[ext_resource type="PackedScene" uid="uid://cl0sr80pslxgj" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_3_d_297_x_420.tscn" id="4_f8wvs"]
+[ext_resource type="PackedScene" uid="uid://d2tthswo8xepi" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_4_d_210_x_297.tscn" id="5_re3t6"]
+[ext_resource type="PackedScene" uid="uid://dr50n45kap50p" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_5_d_148_x_210.tscn" id="6_tgs24"]
+[ext_resource type="PackedScene" uid="uid://dpxjnntaast4w" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_6_d_105_x_148.tscn" id="7_enn6g"]
+[ext_resource type="PackedScene" uid="uid://b5ku3n6sn0yrl" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_7_d_74_x_105.tscn" id="8_kvuh5"]
+[ext_resource type="PackedScene" uid="uid://1pqbogv40w6k" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_8_d_52_x_74.tscn" id="9_6y2nb"]
+[ext_resource type="PackedScene" uid="uid://x1sekmrgn7xe" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_9_d_37_x_52.tscn" id="10_dstb8"]
+[ext_resource type="PackedScene" uid="uid://lailtpnknpwq" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_10_d_26_x_37.tscn" id="11_gy1ai"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j8rqr"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_p6df0"]
+material = SubResource("StandardMaterial3D_j8rqr")
+size = Vector3(1.682, 0.002, 1.682)
+
+[node name="ISO216" type="Node3D" unique_id=1575148158]
+
+[node name="A0D841x1189" parent="." unique_id=1394862943 instance=ExtResource("1_p6df0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.841, 0.001, 0)
+
+[node name="A1D594x841" parent="." unique_id=1998963230 instance=ExtResource("2_wikeo")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.001, -1.188)
+
+[node name="A2D420x594" parent="." unique_id=321384792 instance=ExtResource("3_m1doi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0.001, 0)
+
+[node name="A3D297x420" parent="." unique_id=1340973289 instance=ExtResource("4_f8wvs")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.001, -0.594)
+
+[node name="A4D210x297" parent="." unique_id=1421756913 instance=ExtResource("5_re3t6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21, 0.001, 0)
+
+[node name="A5D148x210" parent="." unique_id=560995788 instance=ExtResource("6_tgs24")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.001, -0.296)
+
+[node name="A6D105x148" parent="." unique_id=1181135581 instance=ExtResource("7_enn6g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.105, 0.001, 0)
+
+[node name="A7D74x105" parent="." unique_id=1258548358 instance=ExtResource("8_kvuh5")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.001, -0.148)
+
+[node name="A8D52x74" parent="." unique_id=1994146208 instance=ExtResource("9_6y2nb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.052, 0.001, 0)
+
+[node name="A9D37x52" parent="." unique_id=1263373475 instance=ExtResource("10_dstb8")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.001, -0.074)
+
+[node name="A10D26x37" parent="." unique_id=1807535356 instance=ExtResource("11_gy1ai")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.026, 0.001, 0)
+
+[node name="GroundD1682x1682" type="MeshInstance3D" parent="." unique_id=1157657226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.841, -0.001, -0.841)
+mesh = SubResource("BoxMesh_p6df0")

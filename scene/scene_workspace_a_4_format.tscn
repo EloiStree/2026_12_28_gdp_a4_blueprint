@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://ca02rhouxomco"]
+
+[ext_resource type="PackedScene" uid="uid://du4iwlkt877uy" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_paper_iso_216.tscn" id="1_r4wun"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_j8rqr"]
+size = Vector3(0.026, 0.001, 0.037)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j8rqr"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_72u5r"]
+material = SubResource("StandardMaterial3D_j8rqr")
+size = Vector3(1.682, 0.002, 1.682)
+
+[node name="SceneWorkspaceA4Format" type="Node3D" unique_id=1667908526]
+
+[node name="ISO216" parent="." unique_id=1575148158 instance=ExtResource("1_r4wun")]
+
+[node name="Godot Size Check" type="MeshInstance3D" parent="." unique_id=1223538564]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.013, 0, -0.018)
+visible = false
+mesh = SubResource("BoxMesh_j8rqr")
+
+[node name="GroundD1682x1682" type="MeshInstance3D" parent="." unique_id=1997837448]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.841, -0.001, -0.841)
+mesh = SubResource("BoxMesh_72u5r")

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bd4jikj831vot"
+path="res://.godot/imported/a6_105_x_148.obj-32d941fb43a8d5e2ff7568a41a56c87e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/a6_105_x_148.obj-32d941fb43a8d5e2ff7568a41a56c87e.mesh"]
+
+source_file="res://addons/2026_12_28_gdp_a4_blueprint/3d/a6_105_x_148.obj"
+dest_files=["res://.godot/imported/a6_105_x_148.obj-32d941fb43a8d5e2ff7568a41a56c87e.mesh", "res://.godot/imported/a6_105_x_148.obj-32d941fb43a8d5e2ff7568a41a56c87e.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
