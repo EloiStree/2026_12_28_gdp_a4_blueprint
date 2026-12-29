@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bv1wwan413mwx"]
+
+[ext_resource type="PackedScene" uid="uid://bhcwto6jfbhib" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_0_d_841_x_1189.tscn" id="1_dcqlp"]
+[ext_resource type="PackedScene" uid="uid://cvdoyeq7utemt" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_1_d_594_x_841.tscn" id="2_sjxgc"]
+[ext_resource type="PackedScene" uid="uid://ciyk6omt6ri4p" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_2_d_420_x_594.tscn" id="3_s68jb"]
+[ext_resource type="PackedScene" uid="uid://cl0sr80pslxgj" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_3_d_297_x_420.tscn" id="4_lc05k"]
+[ext_resource type="PackedScene" uid="uid://d2tthswo8xepi" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_4_d_210_x_297.tscn" id="5_mfk4n"]
+[ext_resource type="PackedScene" uid="uid://dr50n45kap50p" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_5_d_148_x_210.tscn" id="6_buftr"]
+[ext_resource type="PackedScene" uid="uid://dpxjnntaast4w" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_6_d_105_x_148.tscn" id="7_cs66y"]
+[ext_resource type="PackedScene" uid="uid://b5ku3n6sn0yrl" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_7_d_74_x_105.tscn" id="8_qlwf4"]
+[ext_resource type="PackedScene" uid="uid://1pqbogv40w6k" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_8_d_52_x_74.tscn" id="9_2qeqh"]
+[ext_resource type="PackedScene" uid="uid://x1sekmrgn7xe" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_9_d_37_x_52.tscn" id="10_i7trq"]
+[ext_resource type="PackedScene" uid="uid://lailtpnknpwq" path="res://addons/2026_12_28_gdp_a4_blueprint/scene/prefab/prefab_a_10_d_26_x_37.tscn" id="11_jid7v"]
+
+[node name="VerticalIso216" type="Node3D" unique_id=455108069]
+
+[node name="A0D841x1189" parent="." unique_id=1394862943 instance=ExtResource("1_dcqlp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1920929e-07, 0)
+
+[node name="A1D594x841" parent="." unique_id=1998963230 instance=ExtResource("2_sjxgc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
+
+[node name="A2D420x594" parent="." unique_id=321384792 instance=ExtResource("3_s68jb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+
+[node name="A3D297x420" parent="." unique_id=1340973289 instance=ExtResource("4_lc05k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+
+[node name="A4D210x297" parent="." unique_id=1421756913 instance=ExtResource("5_mfk4n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+
+[node name="A5D148x210" parent="." unique_id=560995788 instance=ExtResource("6_buftr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+
+[node name="A6D105x148" parent="." unique_id=1181135581 instance=ExtResource("7_cs66y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+
+[node name="A7D74x105" parent="." unique_id=1258548358 instance=ExtResource("8_qlwf4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+
+[node name="A8D52x74" parent="." unique_id=1994146208 instance=ExtResource("9_2qeqh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+
+[node name="A9D37x52" parent="." unique_id=1263373475 instance=ExtResource("10_i7trq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+
+[node name="A10D26x37" parent="." unique_id=1807535356 instance=ExtResource("11_jid7v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
